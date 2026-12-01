@@ -1,4 +1,5 @@
 mod year_25;
+mod year_26;
 
 use std::env;
 
@@ -20,6 +21,11 @@ fn main() {
             "day3" => println!("{}", year_25::days::day3::solve(input_file)),
             "day4" => println!("{}", year_25::days::day4::solve(input_file)),
             "day5" => println!("{}", year_25::days::day5::solve(input_file)),
+            _ => eprintln!("Unknown day {} in year {}", day, year),
+        }
+    } else if year == "26" {
+        match day.as_str() {
+            "day1" => println!("{}", year_26::days::day1::solve(input_file)),
             _ => eprintln!("Unknown day {} in year {}", day, year),
         }
     } else {

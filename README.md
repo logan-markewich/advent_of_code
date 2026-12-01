@@ -1,11 +1,21 @@
-# Advent of Code 2025
+# Advent of Code
 
-This year, I'm finally going to tackle advent of code all in rust.
+As usual, I'm tackling 2026 with rust. Quite honestly programming by hand has decreased a lot in the last year, so this will be a fun flex for my memory and coding muscles.
 
-I'm fairly new to rust, so not every solution is going to be ideal as I figure out syntax and patterns.
+## 2026 Log
 
-## Log
+<summary>In progress</summary>
+<details>
+### Day 1
 
+Easy enough start. Restructured the repo to handle multiple years, and simple hashmap counting + sorting.
+
+</details>
+
+## 2025 Log
+
+<summary>I guess I fell off after 5 days, oops</summary>
+<details>
 ### Day 1
 
 I got really tripped up on part two, but I think I eventually got a decent-ish (although confusing) solution.
@@ -31,3 +41,4 @@ Honestly the easiest one so far. There's probably a better way to do this beyond
 I got a little sick of the organization, so I did some light refactoring to make the code a little more organized, extensible, and readable.
 
 Day 5 was another straightforward day. Part 2 was fun to thing about how to merge ranges vs. just brute forcing everything. I was prety happy with the sort -> merge approach I came up with.
+</details>
