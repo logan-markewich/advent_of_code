@@ -42,7 +42,7 @@ pub fn solve(input_file: &str) -> String {
     // This will require finding and merging overlapping ranges first
     // And then just adding up the sizes of the merged ranges
     let mut sorted_ranges = ranges;
-    sorted_ranges.sort_by(|a, b| a.start.cmp(&b.start));
+    sorted_ranges.sort_by_key(|a| a.start);
 
     let mut merged_ranges: Vec<Range> = Vec::new();
     for range in sorted_ranges {

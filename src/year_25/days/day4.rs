@@ -47,11 +47,14 @@ impl PaperMap {
                         let ny = y as i32 + dy;
                         let nx = x as i32 + dx;
 
-                        if ny >= 0 && ny < self.height as i32 && nx >= 0 && nx < self.width as i32 {
-                            if self.grid[ny as usize][nx as usize] == '@' {
-                                // println!("Found adjacent @ at ({}, {})", nx, ny);
-                                adjacent_count += 1;
-                            }
+                        if ny >= 0
+                            && ny < self.height as i32
+                            && nx >= 0
+                            && nx < self.width as i32
+                            && self.grid[ny as usize][nx as usize] == '@'
+                        {
+                            // println!("Found adjacent @ at ({}, {})", nx, ny);
+                            adjacent_count += 1;
                         }
                     }
                 }

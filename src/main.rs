@@ -9,7 +9,7 @@ fn main() {
         eprintln!("Usage: {} <year> <day> <input_file>", args[0]);
         return;
     }
-    
+
     let year = &args[1];
     let day = &args[2];
     let input_file = &args[3];
@@ -26,6 +26,7 @@ fn main() {
     } else if year == "26" {
         match day.as_str() {
             "day1" => println!("{}", year_26::days::day1::solve(input_file)),
+            "day2" => println!("{}", year_26::days::day2::solve(input_file)),
             _ => eprintln!("Unknown day {} in year {}", day, year),
         }
     } else {

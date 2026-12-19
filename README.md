@@ -10,6 +10,10 @@ As usual, I'm tackling 2026 with rust. Quite honestly programming by hand has de
 
 Easy enough start. Restructured the repo to handle multiple years, and simple hashmap counting + sorting.
 
+### Day 2
+
+The code is ugly, but I think this is nice. It was kind of unclear that the starting position was change-able, but it should just always be 'r'. Looking at this again there's probably an easier way to do this (likely no need to calculate distance on the fly, it could be encoded into the algo)
+
 </details>
 
 ## 2025 Log
