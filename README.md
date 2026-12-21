@@ -14,6 +14,10 @@ Easy enough start. Restructured the repo to handle multiple years, and simple ha
 
 The code is ugly, but I think this is nice. It was kind of unclear that the starting position was change-able, but it should just always be 'r'. Looking at this again there's probably an easier way to do this (likely no need to calculate distance on the fly, it could be encoded into the algo)
 
+### Day 3
+
+Sneaky sneaky. My part 1 approach kind of shoe-horned me, and it took a while to generalize it. O(n^2) isn't great but I couldn't think of a better optimization.
+
 </details>
 
 ## 2025 Log
