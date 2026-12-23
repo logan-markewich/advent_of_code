@@ -22,6 +22,10 @@ Sneaky sneaky. My part 1 approach kind of shoe-horned me, and it took a while to
 
 This caught me off gaurd for Day 4. Had to iterate and think a lot to arrive at the (pretty simple honestly) solution.
 
+### Day 5
+
+I like how part 1 and part 2 require completely different approaches, this one was fun to think about.
+
 </details>
 
 ## 2025 Log
