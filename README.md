@@ -18,6 +18,10 @@ The code is ugly, but I think this is nice. It was kind of unclear that the star
 
 Sneaky sneaky. My part 1 approach kind of shoe-horned me, and it took a while to generalize it. O(n^2) isn't great but I couldn't think of a better optimization.
 
+### Day 4
+
+This caught me off gaurd for Day 4. Had to iterate and think a lot to arrive at the (pretty simple honestly) solution.
+
 </details>
 
 ## 2025 Log
