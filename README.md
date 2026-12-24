@@ -26,6 +26,10 @@ This caught me off gaurd for Day 4. Had to iterate and think a lot to arrive at 
 
 I like how part 1 and part 2 require completely different approaches, this one was fun to think about.
 
+### Day 6
+
+Difficulty spike here ate me alive. Part 1 was easy enough, but part 2 required some chatting with claude to give enough hints to arrive at a solution. Was probably too big brained for me, I don't work enough with coordinate systems.
+
 </details>
 
 ## 2025 Log

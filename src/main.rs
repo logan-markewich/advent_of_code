@@ -30,6 +30,7 @@ fn main() {
             "day3" => println!("{}", year_26::days::day3::solve(input_file)),
             "day4" => println!("{}", year_26::days::day4::solve(input_file)),
             "day5" => println!("{}", year_26::days::day5::solve(input_file)),
+            "day6" => println!("{}", year_26::days::day6::solve(input_file)),
             _ => eprintln!("Unknown day {} in year {}", day, year),
         }
     } else {
